@@ -1,0 +1,9 @@
+{
+  "name": "Ahmed",
+  "age": 22,
+  "skills": ["Java", "Spring", "SQL"],
+  "address": {
+    "city": "Cairo",
+    "country": "Egypt"
+  }
+}

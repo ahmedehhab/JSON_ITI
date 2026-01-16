@@ -1,0 +1,6 @@
+javac -cp "lib/*" *.java  to compile file 
+java -cp ".:lib/*" Binding      to run run the java file  
+
+java -cp ".:lib/*" GSONN 
+
+JSON_P it has Consume and Produce using json P 

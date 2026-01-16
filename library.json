@@ -1,0 +1,55 @@
+{
+    "Library": {
+        "Location": "",
+        "Description": "Community library containing teaching materials, XML and JSON examples.",
+        "Librarian": "Ahmed Ehab",
+        "Book": [
+            {
+                "@ISBN": "978-0262033848",
+                "@id": "B1",
+                "Title": "Learning XML & JSON",
+                "Author": "Ahmed EHab",
+                "Preface": "This preface explains the goals: demonstrate XML structure, attributes, CDATA, and parsing examples. Special characters like <, >, & are shown.",
+                "Part": [
+                    {
+                        "Title": "Part I: Basics",
+                        "Chapter": [
+                            {
+                                "Title": "Getting Started",
+                                "Summary": "Introduces elements, attributes, and CDATA.",
+                                "Section": [
+                                    {
+                                        "Paragraph": [
+                                            "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaassss"
+                                        ]
+                                    },
+                                    {
+                                        "Paragraph": [
+                                            "asdasjlfnlkasnflkansklfnsaklnfdkasnfcka"
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "Title": "XML vs JSON",
+                                "Summary": "Compares XML and JSON structures and use-cases.",
+                                "Section": [
+                                    {
+                                        "Paragraph": [
+                                            "asjdnasjdlnaslkdnasknd"
+                                        ]
+                                    },
+                                    {
+                                        "Paragraph": [
+                                           "ajkslndklasnflkasnksanlkdnaskdna"
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+}
